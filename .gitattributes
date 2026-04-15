@@ -1,0 +1,9 @@
+* text=auto
+
+*.wav binary
+*.flac binary
+*.mp3 binary
+*.zip binary
+*.pt binary
+*.pth binary
+*.ckpt binary
