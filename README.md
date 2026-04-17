@@ -90,6 +90,10 @@ python final_solution_dfn2_resemble.py --input-dir data --output-dir submission_
 Скрипт не содержит привязок к локальным путям и запускается на любом устройстве при корректно установленном окружении.  
 Поддерживаются режимы `--device auto|cpu|cuda`.
 
+## Сертификат за первое место:
+
+<img width="3402" height="2352" alt="Сертификат ReVoice25" src="https://github.com/user-attachments/assets/f0241dcf-01b2-41a0-95dd-2fbd43c00fb7" />
+
 ## Благодарности
 
 Спасибо организаторам хакатона **ReVoice25 (МТУСИ)** за интересный и практико-ориентированный трек по речевым технологиям.
