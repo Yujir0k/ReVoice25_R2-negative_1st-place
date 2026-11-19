@@ -92,7 +92,7 @@ python final_solution_dfn2_resemble.py --input-dir data --output-dir submission_
 
 ## Сертификат за первое место:
 
-<img width="3402" height="2352" alt="Сертификат ReVoice25" src="https://github.com/user-attachments/assets/f0241dcf-01b2-41a0-95dd-2fbd43c00fb7" />
+<img width="3402" height="2352" alt="Сертификат ReVoice25" src="docs/certificates/06_ReVoice_1st_team.png" />
 
 ## Благодарности
 
